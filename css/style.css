@@ -147,13 +147,12 @@ h1, h2, h3, h4 { font-family: var(--ff-head); color: var(--heading); margin: 0; 
 .site-header.scrolled .header-inner { padding: 12px 0; }
 .brand-logo {
   height: 88px;
-  filter: brightness(0) invert(1) drop-shadow(0 2px 8px rgba(0,0,0,0.35));
-  transition: height 0.3s ease, transform 0.3s ease, filter 0.3s ease;
+  filter: none;
+  transition: height 0.3s ease, transform 0.3s ease;
 }
 .brand:hover .brand-logo { transform: scale(1.05); }
 .scrolled .brand-logo { height: 68px; }
-/* Over the light scrolled header the logo returns to its original colours */
-html:not([data-theme="dark"]) .scrolled .brand-logo { filter: none; }
+/* The logo always keeps its original colours */
 
 .main-nav { display: flex; align-items: center; gap: 30px; }
 .nav-link {
@@ -357,8 +356,9 @@ html[data-theme="dark"] .theme-toggle .icon-moon { opacity: 1; transform: rotate
 .mv-card:hover .mv-icon { transform: rotate(-8deg) scale(1.08); }
 .mv-icon svg { width: 24px; height: 24px; }
 .mv-tag { font-family: var(--ff-mono); font-size: 0.72rem; font-weight: 700; letter-spacing: 2px; color: var(--accent-red); }
-.mv-card h3 { font-size: 1.35rem; margin: 10px 0 12px; }
-.mv-card p { color: var(--text-soft); margin: 0; }
+.mv-card h3 { font-size: 1.2rem; line-height: 1.4; margin: 10px 0 14px; }
+.mv-card p { color: var(--text-soft); margin: 0 0 14px; }
+.mv-card p:last-child { margin-bottom: 0; }
 
 .values-title { text-align: center; font-size: 1.6rem; margin-bottom: 36px; }
 .values-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
@@ -518,7 +518,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon { opacity: 1; transform: rotate
 /* Footer */
 .site-footer { background: var(--dark-2); color: rgba(255,255,255,0.75); padding: 70px 0 0; border-top: 5px solid; border-image: var(--hazard) 5; }
 .footer-inner { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 50px; }
-.footer-logo { height: 58px; filter: brightness(0) invert(1); margin-bottom: 16px; }
+.footer-logo { height: 58px; filter: none; margin-bottom: 16px; }
 .footer-brand p { font-size: 0.9rem; line-height: 1.7; max-width: 280px; }
 .footer-col { display: flex; flex-direction: column; gap: 12px; }
 .footer-col h4 { color: var(--white); font-size: 0.95rem; margin-bottom: 6px; }
