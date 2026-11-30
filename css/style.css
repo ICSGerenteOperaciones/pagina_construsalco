@@ -340,7 +340,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon { opacity: 1; transform: rotate
   background-size: 42px 42px;
   mask-image: radial-gradient(circle at 50% 30%, #000, transparent 75%);
 }
-.about .container { position: relative; z-index: 1; }
+.about .container { position: relative; z-index: 1; max-width: 1380px; }
 .mv-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 34px; margin-bottom: 90px; }
 .mv-card {
   background: rgba(var(--surface-rgb), 0.3); border-radius: var(--radius); padding: 44px;
@@ -357,7 +357,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon { opacity: 1; transform: rotate
 .mv-icon svg { width: 24px; height: 24px; }
 .mv-tag { font-family: var(--ff-mono); font-size: 0.72rem; font-weight: 700; letter-spacing: 2px; color: var(--accent-red); }
 .mv-card h3 { font-size: 1.2rem; line-height: 1.4; margin: 10px 0 14px; }
-.mv-card p { color: var(--text-soft); margin: 0 0 14px; }
+.mv-card p { color: var(--text-soft); margin: 0 0 14px; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 .mv-card p:last-child { margin-bottom: 0; }
 
 .values-title { text-align: center; font-size: 1.6rem; margin-bottom: 36px; }
@@ -377,7 +377,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon { opacity: 1; transform: rotate
   color: rgba(232,53,42,var(--num-alpha));
 }
 .value-card h4 { font-size: 1.05rem; margin-bottom: 8px; color: var(--heading); }
-.value-card p { color: var(--text-soft); font-size: 0.92rem; margin: 0; }
+.value-card p { color: var(--text-soft); font-size: 0.92rem; margin: 0; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 
 /* Process strip */
 .process-strip {
@@ -582,4 +582,28 @@ html[data-theme="dark"] .theme-toggle .icon-moon { opacity: 1; transform: rotate
   .partner-card img { height: 104px; }
   .process-strip { grid-template-columns: 1fr; }
   .blueprint-frame::before, .blueprint-frame::after { width: 20px; height: 20px; }
+}
+
+/* Ethics line */
+.ethics-line {
+  display: flex; gap: 24px; align-items: flex-start; margin: 70px 12px 0; padding: 36px 40px;
+  background: rgba(var(--surface-rgb), 0.3); border-radius: var(--radius);
+  border: 1px solid rgba(var(--border-rgb),0.06); border-left: 5px solid var(--accent-orange);
+  box-shadow: var(--shadow-md);
+}
+.ethics-line h3 { font-size: 1.3rem; margin: 8px 0 10px; }
+.ethics-line p { color: var(--text-soft); margin: 0; text-align: justify; }
+
+/* Opportunities */
+.opportunities { padding: 60px 0; }
+.opp-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 34px; }
+.opp-card {
+  background: rgba(var(--surface-rgb), 0.3); border-radius: var(--radius); padding: 36px 40px;
+  box-shadow: var(--shadow-md); border: 1px solid rgba(var(--border-rgb),0.06); margin: 12px;
+}
+.opp-card h3 { font-size: 1.4rem; margin: 8px 0 10px; }
+.opp-card p { color: var(--text-soft); margin: 0 0 16px; }
+@media (max-width: 768px) {
+  .opp-grid { grid-template-columns: 1fr; }
+  .ethics-line { flex-direction: column; padding: 28px 24px; }
 }
