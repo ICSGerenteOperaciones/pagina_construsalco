@@ -1,9 +1,9 @@
 :root {
-  --dark: #2e4c4c;
+  --dark: #2e4e4d;
   --dark-2: #223a3a;
-  --accent-red: #ff1e26;
-  --accent-orange: #fd3e24;
-  --gray: #767c85;
+  --accent-red: #e62235;
+  --accent-orange: #e84430;
+  --gray: #767e87;
   --light: #f5f7f7;
   --white: #ffffff;
   --gradient: linear-gradient(135deg, var(--accent-red), var(--accent-orange));
@@ -19,14 +19,14 @@
   --surface-rgb: 255, 255, 255;
   --surface-soft: #f5f7f7;
   --soft-rgb: 245, 247, 247;
-  --heading: #2e4c4c;
+  --heading: #2e4e4d;
   --text: #1c2f2f;
-  --text-soft: #3c595d;
-  --border-rgb: 46, 76, 76;
+  --text-soft: #3d5b5f;
+  --border-rgb: 46, 78, 77;
   --header-scrolled-bg: rgba(255, 255, 255, 0.95);
   --ghost-alpha: 0.06;
   --num-alpha: 0.18;
-  --shadow-md: 0 12px 30px -12px rgba(46, 76, 76, 0.25);
+  --shadow-md: 0 12px 30px -12px rgba(46, 78, 77, 0.25);
   --shadow-lg: 0 25px 60px -20px rgba(22, 38, 38, 0.35);
 }
 
@@ -63,8 +63,8 @@ body {
   font-family: var(--ff-body);
   color: var(--text);
   background:
-    radial-gradient(circle at 15% 0%, rgba(253,62,36,0.07), transparent 40%),
-    radial-gradient(circle at 85% 8%, rgba(255,30,38,0.05), transparent 42%),
+    radial-gradient(circle at 15% 0%, rgba(232,68,48,0.07), transparent 40%),
+    radial-gradient(circle at 85% 8%, rgba(230,34,53,0.05), transparent 42%),
     var(--page-bg);
   line-height: 1.6;
   overflow-x: hidden;
@@ -374,7 +374,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon { opacity: 1; transform: rotate
 }
 .value-num {
   font-family: var(--ff-mono); font-size: 1.5rem; font-weight: 700;
-  color: rgba(255,30,38,var(--num-alpha));
+  color: rgba(230,34,53,var(--num-alpha));
 }
 .value-card h4 { font-size: 1.05rem; margin-bottom: 8px; color: var(--heading); }
 .value-card p { color: var(--text-soft); font-size: 0.92rem; margin: 0; text-align: justify; hyphens: none; -webkit-hyphens: none; }
@@ -410,7 +410,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon { opacity: 1; transform: rotate
 .service-row.reverse .service-media { order: 2; }
 .service-ghost {
   position: absolute; top: -10px; right: 30px; font-family: var(--ff-mono); font-weight: 700;
-  font-size: clamp(5rem, 9vw, 8rem); color: rgba(255,30,38,var(--ghost-alpha)); line-height: 1; z-index: 0;
+  font-size: clamp(5rem, 9vw, 8rem); color: rgba(230,34,53,var(--ghost-alpha)); line-height: 1; z-index: 0;
   pointer-events: none;
 }
 .service-row.reverse .service-ghost { right: auto; left: 30px; }
