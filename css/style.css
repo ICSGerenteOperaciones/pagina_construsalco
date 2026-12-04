@@ -623,3 +623,23 @@ html[data-theme="dark"] .theme-toggle .icon-moon { opacity: 1; transform: rotate
 }
 .quality-foot span { font-family: var(--ff-mono); font-size: 0.8rem; color: var(--gray); }
 @media (max-width: 768px) { .quality-card { padding: 30px 24px; } }
+
+/* Quality policy as collapsible box */
+.quality-card { padding: 0; overflow: hidden; }
+.quality-card summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; gap: 18px; padding: 26px 34px;
+}
+.quality-card summary::-webkit-details-marker { display: none; }
+.quality-sum-icon {
+  width: 48px; height: 48px; border-radius: 12px; background: var(--gradient); color: var(--white);
+  display: flex; align-items: center; justify-content: center; flex: none;
+}
+.quality-sum-icon svg { width: 24px; height: 24px; }
+.quality-sum-text { display: flex; flex-direction: column; gap: 4px; flex: 1; }
+.quality-sum-text strong { font-family: var(--ff-head); font-size: 1.1rem; color: var(--heading); }
+.quality-sum-text small { color: var(--gray); font-size: 0.85rem; }
+.quality-chev { font-size: 1.4rem; color: var(--accent-red); transition: transform 0.3s ease; }
+.quality-card[open] .quality-chev { transform: rotate(180deg); }
+.quality-card[open] summary { border-bottom: 1px dashed rgba(var(--border-rgb),0.18); }
+.quality-body { padding: 34px 52px 44px; }
+@media (max-width: 768px) { .quality-card summary { padding: 20px 22px; } .quality-body { padding: 24px 22px 30px; } }
