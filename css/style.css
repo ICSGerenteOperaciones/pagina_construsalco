@@ -357,7 +357,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon { opacity: 1; transform: rotate
 .mv-icon svg { width: 24px; height: 24px; }
 .mv-tag { font-family: var(--ff-mono); font-size: 0.72rem; font-weight: 700; letter-spacing: 2px; color: var(--accent-red); }
 .mv-card h3 { font-size: 1.2rem; line-height: 1.4; margin: 10px 0 14px; }
-.mv-card p { color: var(--text-soft); margin: 0 0 14px; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.mv-card p { color: var(--text-soft); margin: 0 0 14px; text-align: justify; hyphens: none; -webkit-hyphens: none; }
 .mv-card p:last-child { margin-bottom: 0; }
 
 .values-title { text-align: center; font-size: 1.6rem; margin-bottom: 36px; }
@@ -377,7 +377,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon { opacity: 1; transform: rotate
   color: rgba(255,30,38,var(--num-alpha));
 }
 .value-card h4 { font-size: 1.05rem; margin-bottom: 8px; color: var(--heading); }
-.value-card p { color: var(--text-soft); font-size: 0.92rem; margin: 0; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.value-card p { color: var(--text-soft); font-size: 0.92rem; margin: 0; text-align: justify; hyphens: none; -webkit-hyphens: none; }
 
 /* Process strip */
 .process-strip {
@@ -607,3 +607,19 @@ html[data-theme="dark"] .theme-toggle .icon-moon { opacity: 1; transform: rotate
   .opp-grid { grid-template-columns: 1fr; }
   .ethics-line { flex-direction: column; padding: 28px 24px; }
 }
+
+/* Quality policy */
+.quality-card {
+  background: rgba(var(--surface-rgb), 0.3); border-radius: var(--radius); padding: 44px 52px;
+  box-shadow: var(--shadow-md); border: 1px solid rgba(var(--border-rgb),0.06); margin: 12px;
+}
+.quality-card p, .quality-list li { color: var(--text-soft); text-align: justify; hyphens: none; -webkit-hyphens: none; }
+.quality-card p { margin: 0 0 16px; }
+.quality-list { margin: 0 0 20px; padding-left: 26px; display: flex; flex-direction: column; gap: 12px; }
+.quality-list li::marker { color: var(--accent-red); font-weight: 700; }
+.quality-foot {
+  display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+  margin-top: 28px; padding-top: 22px; border-top: 1px dashed rgba(var(--border-rgb),0.18);
+}
+.quality-foot span { font-family: var(--ff-mono); font-size: 0.8rem; color: var(--gray); }
+@media (max-width: 768px) { .quality-card { padding: 30px 24px; } }
